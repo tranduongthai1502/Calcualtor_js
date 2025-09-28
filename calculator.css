@@ -1,0 +1,82 @@
+/* Reset mặc định */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f1f3f6;
+}
+.container{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+.calculator{
+    background-color: rgb(146, 205, 205);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.3); ;
+}
+
+.input input{
+    width: 100%;
+    height: 60px;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+    text-align: right;
+    background: #d5f5d8;
+    padding:10px ;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.button{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.button input{
+    display: block;
+    width: 70px;
+    height: 60px;
+    margin: 0 5px;
+    font-size: 18px;
+    padding: 0.75e, 1.5em;
+    font-weight: bold;
+    border: 2px solid #000000;
+    border-radius: 12px;
+    background: #e8e8e8;
+    color: #333;
+    transform: translateY(-0.2em);
+    cursor: pointer; 
+    transition: transform 0.1s ease;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+}
+
+.button input:hover{
+    transform: translateY(-0.33em);
+}
+
+.button input:active{
+    transform: translateY(0);
+}
+
+.button input[value='=']{
+    background: #81eb8b;
+    flex: 1;
+}
+
+.button input[value='AC']{
+    background: #eaf02e;
+}
+
+.button input[value='DE']{
+    background: #f08c2e;
+}
